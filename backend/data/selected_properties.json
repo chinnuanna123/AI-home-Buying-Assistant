@@ -1,0 +1,48 @@
+{
+    "3cac8592-2997-4f06-baaa-29821d32966f": [],
+    "cf71d62c-5388-4cdd-b5de-f4e5ee9f89e3": [
+        {
+            "id": "property_2",
+            "name": "3 BHK Flat for Sale in Gunjur, Bangalore - MagicBricks",
+            "location": "Whitefield, Bangalore; Gunjur, Bangalore",
+            "price": "\u20b91.67 Cr",
+            "bedrooms": 3,
+            "bathrooms": null,
+            "areaSqFt": 1790,
+            "description": "This is a 3 BHK apartment located in Whitefield, Bangalore. The property is priced at \u20b91.28 Cr.",
+            "imageUrl": "https://placehold.co/400x300/E0F2F7/000000?text=Property+2",
+            "link": "https://www.magicbricks.com/3-bhk-flats-in-gunjur-bangalore-for-sale-pppfs",
+            "property_type": "Flat",
+            "amenities": [
+                "Parking"
+            ],
+            "landmarks": [
+                "Proximity To Key It Parks And Malls",
+                "Are There Any Builder Floor In Gunjur Available For Sale?Yes, There Are 200+ Builder Floors Available For Sale In Gunjur.Builder Floors In Gunjurcome With Parking Spaces And All Other Modern Amenities For A Comfortable Stay."
+            ],
+            "selected_at": "2025-06-23T10:34:30.283599",
+            "selection_id": "sel_3_1750655070",
+            "user_notes": "",
+            "status": "interested"
+        },
+        {
+            "id": "property_2",
+            "name": "2 Bhk Flats In Indira Nagar Bangalore",
+            "location": "2 BHK for sale in Indira Nagar, Bangalore",
+            "price": "\u20b91.61 Cr",
+            "bedrooms": 2,
+            "bathrooms": null,
+            "areaSqFt": 1344,
+            "description": "This is a 2 BHK flat located in 2 BHK for sale in Indira Nagar, Bangalore. It offers a carpet area of 1344 sq ft. The property is priced at \u20b91.61 Cr.",
+            "imageUrl": "https://placehold.co/400x300/E0F2F7/000000?text=Property+2",
+            "link": "https://www.99acres.com/2-bhk-flats-in-indira-nagar-bangalore-east-ffid",
+            "property_type": "Flat",
+            "amenities": null,
+            "landmarks": null,
+            "selected_at": "2025-06-23T15:16:59.346556",
+            "selection_id": "sel_4_1750672019",
+            "user_notes": "",
+            "status": "interested"
+        }
+    ]
+}
